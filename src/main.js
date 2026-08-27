@@ -250,3 +250,6 @@ document.querySelectorAll('.service-details').forEach((details) => {
   who.innerHTML = `<small>Кому может подойти</small><p>Тем, кто рассматривает «${serviceName}» для своей задачи.</p>`
   details.insertBefore(who, details.children[1])
 })
+const yandexWidget = 'https://yandex.ru/map-widget/v1/?ll=38.959827%2C45.10795&mode=search&oid=116503036441&ol=biz&z=16.3'
+const mapFrame = document.querySelector('.map-frame iframe')
+if (mapFrame) mapFrame.src = yandexWidget
