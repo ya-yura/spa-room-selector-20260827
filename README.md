@@ -50,4 +50,4 @@ npm run preview
 
 В репозитории настроен GitHub Actions workflow `.github/workflows/deploy.yml`: он собирает проект и публикует папку `dist` в GitHub Pages при push в `main`.
 
-Live demo: будет добавлено после публикации репозитория.
+Live demo: https://ya-yura.github.io/spa-room-selector-20260827/
